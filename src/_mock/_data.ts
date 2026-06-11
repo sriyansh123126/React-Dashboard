@@ -2,10 +2,7 @@ import {
   _id,
   _price,
   _times,
-  _company,
-  _boolean,
   _fullName,
-  _taskNames,
   _postTitles,
   _description,
   _productNames,
@@ -14,34 +11,60 @@ import {
 // ----------------------------------------------------------------------
 
 export const _myAccount = {
-  displayName: 'Jaydon Frankie',
-  email: 'demo@minimals.cc',
-  photoURL: '/assets/images/avatar/avatar-25.webp',
+  displayName: 'Sriyansh Rajput',
+  email: 'rajputsriyansh631@gmail.com',
+  photoURL: '/assets/images/avatar/sriy.jpeg',
 };
 
 // ----------------------------------------------------------------------
 
-export const _users = [...Array(24)].map((_, index) => ({
-  id: _id(index),
-  name: _fullName(index),
-  company: _company(index),
-  isVerified: _boolean(index),
-  avatarUrl: `/assets/images/avatar/avatar-${index + 1}.webp`,
-  status: index % 4 ? 'active' : 'banned',
-  role:
-    [
-      'Leader',
-      'Hr Manager',
-      'UI Designer',
-      'UX Designer',
-      'UI/UX Designer',
-      'Project Manager',
-      'Backend Developer',
-      'Full Stack Designer',
-      'Front End Developer',
-      'Full Stack Developer',
-    ][index] || 'UI Designer',
-}));
+     export const _users = [
+  {
+    id: '1',
+    name: 'Portfolio Website',
+    company: 'React JS + MUI',
+    role: 'Frontend Project',
+    isVerified: true,
+    avatarUrl: '/assets/images/avatar/avatar-1.webp',
+    status: 'Completed',
+  },
+  {
+    id: '2',
+    name: 'Task Manager',
+    company: 'React JS',
+    role: 'CRUD Application',
+    isVerified: true,
+    avatarUrl: '/assets/images/avatar/avatar-2.webp',
+    status: 'Completed',
+  },
+  {
+    id: '3',
+    name: 'Weather App',
+    company: 'JavaScript API',
+    role: 'API Project',
+    isVerified: true,
+    avatarUrl: '/assets/images/avatar/avatar-3.webp',
+    status: 'Completed',
+  },
+  {
+    id: '4',
+    name: 'E-Commerce UI',
+    company: 'React + Tailwind',
+    role: 'Frontend Project',
+    isVerified: true,
+    avatarUrl: '/assets/images/avatar/avatar-4.webp',
+    status: 'In Progress',
+  },
+  {
+    id: '5',
+    name: 'Blog Website',
+    company: 'React JS',
+    role: 'Frontend Project',
+    isVerified: true,
+    avatarUrl: '/assets/images/avatar/avatar-5.webp',
+    status: 'Completed',
+  },
+];
 
 // ----------------------------------------------------------------------
 
@@ -102,62 +125,99 @@ export const _langs = [
   {
     value: 'en',
     label: 'English',
-    icon: '/assets/icons/flags/ic-flag-en.svg',
+    icon: '/assets/icons/flags/ic-flag-in.svg',
   },
   {
     value: 'de',
     label: 'German',
-    icon: '/assets/icons/flags/ic-flag-de.svg',
+    icon: '/assets/icons/flags/ic-flag-in.svg',
   },
   {
     value: 'fr',
     label: 'French',
-    icon: '/assets/icons/flags/ic-flag-fr.svg',
+    icon: '/assets/icons/flags/ic-flag-in.svg',
   },
 ];
 
 // ----------------------------------------------------------------------
 
-export const _timeline = [...Array(5)].map((_, index) => ({
-  id: _id(index),
-  title: [
-    '1983, orders, $4220',
-    '12 Invoices have been paid',
-    'Order #37745 from September',
-    'New order placed #XF-2356',
-    'New order placed #XF-2346',
-  ][index],
-  type: `order${index + 1}`,
-  time: _times(index),
-}));
-
-export const _traffic = [
+      export const _timeline = [
   {
-    value: 'facebook',
-    label: 'Facebook',
-    total: 19500,
+    id: '1',
+    title: 'Started Learning HTML & CSS',
+    type: 'order1',
+    time: new Date(),
   },
   {
-    value: 'google',
-    label: 'Google',
-    total: 91200,
+    id: '2',
+    title: 'Learned JavaScript',
+    type: 'order2',
+    time: new Date(),
+  },
+  {
+    id: '3',
+    title: 'Built First React Project',
+    type: 'order3',
+    time: new Date(),
+  },
+  {
+    id: '4',
+    title: 'Completed 10+ Projects',
+    type: 'order4',
+    time: new Date(),
+  },
+  {
+    id: '5',
+    title: 'Preparing For Frontend Developer Role',
+    type: 'order5',
+    time: new Date(),
+  },
+]; 
+      export const _traffic = [
+  {
+    value: 'github',
+    label: 'GitHub',
+    total: 30,
   },
   {
     value: 'linkedin',
-    label: 'Linkedin',
-    total: 69800,
+    label: 'LinkedIn',
+    total: 500,
   },
   {
-    value: 'twitter',
-    label: 'Twitter',
-    total: 84900,
+    value: 'react',
+    label: 'React Projects',
+    total: 10,
+  },
+  {
+    value: 'certificate',
+    label: 'Certificates',
+    total: 10,
   },
 ];
 
-export const _tasks = Array.from({ length: 5 }, (_, index) => ({
-  id: _id(index),
-  name: _taskNames(index),
-}));
+       export const _tasks = [
+  {
+    id: '1',
+    name: 'Master React JS',
+  },
+  {
+    id: '2',
+    name: 'Learn Next.js',
+  },
+  {
+    id: '3',
+    name: 'Build Full Stack Projects',
+  },
+  {
+    id: '4',
+    name: 'Improve DSA Skills',
+  },
+  {
+    id: '5',
+    name: 'Get Frontend Developer Job',
+  },
+];
 
 // ----------------------------------------------------------------------
 
